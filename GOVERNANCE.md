@@ -19,6 +19,8 @@ The license model — CC BY 4.0 for the specification, Apache 2.0 for normative 
 - **Conformance level definitions and required predicates:** treated as substantive.
 - **Profile definitions:** profiles are normative specifications in their own right; their governance follows the same model.
 
+**Working-draft tags vs. ratification.** Tagging a `0.y.z` working draft for rendering and citation — as with each working draft published to date — is an editorial *publication* step, not ratification of the protocol, and does not by itself require the comment period above to have elapsed. The comment period gates *ratified* releases on the path toward 1.0. Substantive changes carried in a working-draft tag remain open for comment via the issue tracker and may be revised in a subsequent working draft.
+
 Editor decisions during Phase 0 are final, with the explicit understanding that contributor feedback consistently overridden by the editor indicates a governance failure, not a contributor failure.
 
 ## Versioning

@@ -2,7 +2,7 @@
 
 All notable changes to the Proof of Insight specification are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); the protocol follows semantic-style versioning at the protocol level (see [GOVERNANCE.md](GOVERNANCE.md)).
 
-## [0.7.0] — UNRELEASED (working draft)
+## [0.7.0] — 2026-06-25 (working draft)
 
 Document and protocol version are intentionally the same. **v0.7.0 is not backward-compatible with v0.6.2.** It is the single pre-1.0 revision that alters identity computation and value encodings; every v0.6.2 proof must be re-issued under v0.7.0 to claim v0.7.0 conformance. No production deployments exist at any version. The rationale for taking these changes as a minor bump (rather than as a major bump or a sequence of patches) is given in the specification's Appendix E and in [GOVERNANCE.md](GOVERNANCE.md); the pre-1.0 versioning rule is stated there. A full, grouped change list is in the specification's Appendix D.
 

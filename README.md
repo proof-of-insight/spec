@@ -1,17 +1,18 @@
 # Proof of Insight — Specification
 
-**Status:** Working Draft v0.6.2 — circulated for review by domain experts. Not a published standard. No production deployments exist at any version.
+**Status:** Working Draft v0.7.0 — circulated for review by domain experts. Not a published standard. No production deployments exist at any version. v0.7.0 supersedes v0.6.2 with breaking changes to step identity and value encodings; v0.6.2 proofs must be re-issued, not re-labeled.
 
-**Canonical URL:** <https://proofofinsight.org/spec/v0.6.2/>
+**Canonical URL:** <https://proofofinsight.org/spec/v0.7.0/>
 
 Proof of Insight (PoI) is an open specification for verifiable evidence in agentic AI analyses operating in regulated contexts. It defines a content-addressed, signed directed acyclic graph of typed derivation steps and a single mechanical algorithm that verifies analyses produced by agentic AI systems.
 
 ## Read the specification
 
-- Working draft (markdown): [versions/v0.6.2.md](versions/v0.6.2.md)
-- Rendered version: <https://proofofinsight.org/spec/v0.6.2/>
-- JSON Schema for the Insight Step: [schema/v0.6.2/step.json](schema/v0.6.2/step.json)
-- Changes from v0.6.1: [CHANGELOG.md](CHANGELOG.md)
+- Working draft (markdown): [versions/v0.7.0.md](versions/v0.7.0.md)
+- Rendered version: <https://proofofinsight.org/spec/v0.7.0/>
+- JSON Schema for the Insight Step: [schema/v0.7.0/step.json](schema/v0.7.0/step.json)
+- Changes from v0.6.2: [CHANGELOG.md](CHANGELOG.md)
+- Previous version: [versions/v0.6.2.md](versions/v0.6.2.md) — <https://proofofinsight.org/spec/v0.6.2/>
 
 ## Scope
 
