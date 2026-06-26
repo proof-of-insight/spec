@@ -20,3 +20,6 @@ Thumbs.db
 # Local environments
 .env
 .env.local
+
+# Local editorial scratch notes (per-developer to-do, not part of the record)
+scratch-plan.md
