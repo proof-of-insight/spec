@@ -1,0 +1,19 @@
+.gitignore
+  s_5b16f086b0ed9c::t_c0ce28e0a3f163 23-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.1",
+  "base_commit_sha": "3ef27e4f040e480606cacc723a62b7bd5747c3c0",
+  "prompts": {},
+  "sessions": {
+    "s_5b16f086b0ed9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27918a68-13d8-4f78-ac7c-6d09e7aa82d7",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "jkotze <jacques.kotze@gmail.com>"
+    }
+  }
+}
