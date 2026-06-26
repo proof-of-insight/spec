@@ -134,10 +134,12 @@ Every place the version is written, in `versions/vX.Y.Z.md` unless noted:
 - [ ] Appendix D — heading "Changes from vN"
 - [ ] End line — `*End of vX.Y.Z working draft.*`
 - [ ] `schema/vX.Y.Z/step.json` — `$id` + `version` const (standalone copy)
-- [ ] CHANGELOG.md — `## [X.Y.Z] — DATE (working draft)`
+- [ ] CHANGELOG.md — `## [X.Y.Z] — DATE (working draft)` (date it at the release, Phase 3)
+- [ ] `README.md` — Status line, Canonical URL, the "Read the specification" links (working draft, rendered, schema), and "Changes from vN"; keep a "Previous version" pointer to vN
+- [ ] `website/index.html` — the landing-page swap (see the Landing-page checklist below), done at Phase 4 when the version is tagged and rendered
 
-Audit: `grep -n "vN" versions/vX.Y.Z.md` should return only intentional
-"changes-from-vN" prose, never a live URL, `$id`, or `manifest_version`.
+Audit: `grep -n "vN" versions/vX.Y.Z.md README.md` should return only intentional
+"changes-from-vN" / "previous version" prose, never a live URL, `$id`, or `manifest_version`.
 
 ## Landing-page checklist (`website/index.html` — Phase 4)
 
