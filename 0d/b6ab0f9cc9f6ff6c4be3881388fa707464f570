@@ -1,0 +1,19 @@
+GOVERNANCE.md
+  s_5b16f086b0ed9c::t_4371b180683de4 26,29-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.1",
+  "base_commit_sha": "0db6ab0f9cc9f6ff6c4be3881388fa707464f570",
+  "prompts": {},
+  "sessions": {
+    "s_5b16f086b0ed9c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "27918a68-13d8-4f78-ac7c-6d09e7aa82d7",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "jkotze <jacques.kotze@gmail.com>"
+    }
+  }
+}
