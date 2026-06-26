@@ -23,11 +23,13 @@ Editor decisions during Phase 0 are final, with the explicit understanding that 
 
 ## Versioning
 
-The specification uses semantic-style versioning at the protocol level:
+The specification uses semantic-style versioning at the protocol level. Once the protocol reaches 1.0, the standard rules apply:
 
 - **Major (X.0.0):** breaking changes to verification semantics or step taxonomy.
-- **Minor (0.X.0):** backward-compatible additions. Existing conformant implementations remain conformant.
-- **Patch (0.0.X):** editorial corrections only. Protocol semantics unchanged.
+- **Minor (X.Y.0):** backward-compatible additions. Existing conformant implementations remain conformant.
+- **Patch (X.Y.Z):** editorial corrections only. Protocol semantics unchanged.
+
+**Pre-1.0 (0.y.z).** While the protocol is below 1.0 it is in initial development, and the standard SemVer allowance for the 0.y.z range applies (Semantic Versioning §4): breaking changes MAY occur and are taken by incrementing the **minor** version (0.y → 0.(y+1)), not by a major bump. Within a 0.y line, patch releases (0.y.z) remain backward-compatible — no proof conformant at 0.y.0 is rendered non-conformant, and no step identity changes value. Identity- or encoding-affecting changes are deliberately batched into a single minor revision so that the break is taken exactly once; the rationale for a given revision is recorded in the specification's versioning-rationale appendix. This pre-1.0 allowance retires at 1.0, after which the rules above govern.
 
 Document and protocol version are intentionally the same, as stated in the specification's status section.
 
